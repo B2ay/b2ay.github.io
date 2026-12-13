@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abdo4467j-ai.github.io/bay/sitemap.xml
+Sitemap: https://b2ay.github.io/sitemap.xml
