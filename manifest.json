@@ -1,0 +1,41 @@
+{
+  "name": "منصة باي التقنية | BAY Technology",
+  "short_name": "BAY",
+  "description": "استوديو المنتجات الرقمية — تطوير المواقع الإلكترونية، تطبيقات أندرويد وسطح المكتب، الأنظمة البرمجية المخصصة، التصميم الجرافيكي والهوية البصرية، المونتاج، والدعم التقني.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#191D21",
+  "theme_color": "#191D21",
+  "categories": ["business", "productivity", "technology"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
